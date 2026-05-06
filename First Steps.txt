@@ -1,0 +1,5 @@
+ 1. Install Anaconda: wget https://repo.anaconda.com/archive/Anaconda3-2025.12-2-Linux-x86_64.sh - take proper version
+        bash Anaconda3-2025.12-2-Linux-x86_64.sh -- to run installator
+        conda --version --- to check installation
+
+        conda create -p venv python==3.10
